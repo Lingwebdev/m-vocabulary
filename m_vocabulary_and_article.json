@@ -1,0 +1,339 @@
+{
+  "vocabulary": [
+    {
+      "word": "machine",
+      "meaning": "n. 机器",
+      "sentence": "This machine can make many toys.",
+      "sentence_translation": "这台机器能制造许多玩具。"
+    },
+    {
+      "word": "mad",
+      "meaning": "adj. 发疯的；生气的",
+      "sentence": "My father was mad because I came home late.",
+      "sentence_translation": "我回家晚了，爸爸很生气。"
+    },
+    {
+      "word": "magazine",
+      "meaning": "n. 杂志",
+      "sentence": "My sister reads a magazine every Sunday.",
+      "sentence_translation": "我姐姐每个星期天都看杂志。"
+    },
+    {
+      "word": "magic",
+      "meaning": "adj. 有魔力的；神奇的；n. 魔法；魔力",
+      "sentence": "The magician showed us a magic trick.",
+      "sentence_translation": "魔术师给我们表演了一个魔术。"
+    },
+    {
+      "word": "mail",
+      "meaning": "n. 邮政；邮递；v.（美）邮寄",
+      "sentence": "I will mail this letter tomorrow.",
+      "sentence_translation": "我明天会把这封信寄出去。"
+    },
+    {
+      "word": "main",
+      "meaning": "adj. 主要的",
+      "sentence": "The main reason is that we need more time.",
+      "sentence_translation": "主要原因是我们需要更多时间。"
+    },
+    {
+      "word": "maintain",
+      "meaning": "v. 保持；维持；维修；主张；供养",
+      "sentence": "We should maintain a clean classroom.",
+      "sentence_translation": "我们应该保持教室干净。"
+    },
+    {
+      "word": "major",
+      "meaning": "adj. 较大的；主要的；n. 专业；主修课程；少校；v. 主修",
+      "sentence": "Her major is English.",
+      "sentence_translation": "她的专业是英语。"
+    },
+    {
+      "word": "make",
+      "meaning": "vt. 制造；做；使得",
+      "sentence": "I want to make a birthday card for my friend.",
+      "sentence_translation": "我想为朋友制作一张生日贺卡。"
+    },
+    {
+      "word": "manufacture",
+      "meaning": "v. 制造；生产；n. 制造业；产品",
+      "sentence": "This company manufactures computers.",
+      "sentence_translation": "这家公司生产电脑。"
+    },
+    {
+      "word": "manner",
+      "meaning": "n. 方式；态度；举止",
+      "sentence": "He speaks to everyone in a friendly manner.",
+      "sentence_translation": "他用友好的方式和每个人说话。"
+    },
+    {
+      "word": "March",
+      "meaning": "n. 三月",
+      "sentence": "Our new term begins in March.",
+      "sentence_translation": "我们的新学期在三月开始。"
+    },
+    {
+      "word": "mark",
+      "meaning": "n. 标记；分数；痕迹；vt. 标明；作记号于",
+      "sentence": "Please mark the correct answer.",
+      "sentence_translation": "请标出正确答案。"
+    },
+    {
+      "word": "master",
+      "meaning": "vt. 精通；掌握；n. 主人；大师；硕士",
+      "sentence": "She works hard to master English.",
+      "sentence_translation": "她努力学习以掌握英语。"
+    },
+    {
+      "word": "match",
+      "meaning": "vt. 使相配；使成对；n. 比赛；竞赛；火柴",
+      "sentence": "The blue shirt matches your trousers.",
+      "sentence_translation": "这件蓝色衬衫和你的裤子很相配。"
+    },
+    {
+      "word": "mate",
+      "meaning": "n. 同事；伙伴；配偶",
+      "sentence": "Tom is my classmate and good mate.",
+      "sentence_translation": "汤姆是我的同学，也是我的好伙伴。"
+    },
+    {
+      "word": "material",
+      "meaning": "n. 材料；原料；adj. 物质的；重要的",
+      "sentence": "We need some paper and other materials.",
+      "sentence_translation": "我们需要一些纸和其他材料。"
+    },
+    {
+      "word": "matter",
+      "meaning": "n. 要紧事；事情；问题；vi. 要紧；有重大关系",
+      "sentence": "Your health matters more than your marks.",
+      "sentence_translation": "你的健康比分数更重要。"
+    },
+    {
+      "word": "maximum",
+      "meaning": "adj. 最大量的；最大限度的；n. 最大量；最大限度",
+      "sentence": "The maximum number of students is thirty.",
+      "sentence_translation": "学生人数上限是三十人。"
+    },
+    {
+      "word": "May",
+      "meaning": "n. 五月",
+      "sentence": "The weather is warm in May.",
+      "sentence_translation": "五月的天气很暖和。"
+    },
+    {
+      "word": "meal",
+      "meaning": "n. 一餐（饭）",
+      "sentence": "We have our evening meal at six.",
+      "sentence_translation": "我们六点吃晚饭。"
+    },
+    {
+      "word": "meaning",
+      "meaning": "n. 意思；含义",
+      "sentence": "What is the meaning of this word?",
+      "sentence_translation": "这个单词是什么意思？"
+    },
+    {
+      "word": "means",
+      "meaning": "n. 方法；手段；财产",
+      "sentence": "Reading is a good means of learning.",
+      "sentence_translation": "阅读是一种很好的学习方法。"
+    },
+    {
+      "word": "measure",
+      "meaning": "v. 测量；判断；n. 措施；尺寸",
+      "sentence": "The teacher will measure the length of the desk.",
+      "sentence_translation": "老师将测量这张桌子的长度。"
+    },
+    {
+      "word": "meat",
+      "meaning": "n.（猪、牛、羊等的）肉",
+      "sentence": "My mother bought some meat for dinner.",
+      "sentence_translation": "我妈妈买了一些肉做晚饭。"
+    },
+    {
+      "word": "medical",
+      "meaning": "adj. 医学的；医疗的",
+      "sentence": "The hospital offers good medical care.",
+      "sentence_translation": "这家医院提供良好的医疗服务。"
+    },
+    {
+      "word": "medium",
+      "meaning": "n. 媒体；媒介；adj. 中间的；中等的",
+      "sentence": "I would like a medium-sized cup of tea.",
+      "sentence_translation": "我想要一杯中杯茶。"
+    },
+    {
+      "word": "member",
+      "meaning": "n. 成员；会员",
+      "sentence": "Every member of our team must help.",
+      "sentence_translation": "我们队的每个成员都必须帮忙。"
+    },
+    {
+      "word": "memo",
+      "meaning": "n. 备忘录",
+      "sentence": "I wrote a memo to remind myself of the meeting.",
+      "sentence_translation": "我写了一份备忘录，提醒自己参加会议。"
+    },
+    {
+      "word": "memory",
+      "meaning": "n. 回忆；记忆",
+      "sentence": "I have a happy memory of my first school day.",
+      "sentence_translation": "我对上学第一天有一段快乐的回忆。"
+    },
+    {
+      "word": "mention",
+      "meaning": "n. 提及；记载；vt. 提到；说起；提名表扬",
+      "sentence": "The teacher mentioned your good work.",
+      "sentence_translation": "老师提到了你做得好的地方。"
+    },
+    {
+      "word": "message",
+      "meaning": "n. 消息；音信",
+      "sentence": "I got a message from my friend.",
+      "sentence_translation": "我收到了朋友发来的消息。"
+    },
+    {
+      "word": "method",
+      "meaning": "n. 方法；办法",
+      "sentence": "This method makes English easier to learn.",
+      "sentence_translation": "这个方法让英语更容易学。"
+    },
+    {
+      "word": "microwave",
+      "meaning": "n. 微波炉",
+      "sentence": "We use a microwave to heat the food.",
+      "sentence_translation": "我们用微波炉加热食物。"
+    },
+    {
+      "word": "middle",
+      "meaning": "n. 中间；中部；腰部；adj. 中间的；中等的",
+      "sentence": "The school is in the middle of the town.",
+      "sentence_translation": "学校在镇子的中间。"
+    },
+    {
+      "word": "mile",
+      "meaning": "n. 英里",
+      "sentence": "The park is about one mile from here.",
+      "sentence_translation": "公园离这里大约一英里。"
+    },
+    {
+      "word": "milk",
+      "meaning": "n. 牛奶；vt. 挤奶",
+      "sentence": "I drink a glass of milk every morning.",
+      "sentence_translation": "我每天早上喝一杯牛奶。"
+    },
+    {
+      "word": "million",
+      "meaning": "num. 百万；n. 百万个（人或物）",
+      "sentence": "More than one million people live in this city.",
+      "sentence_translation": "这座城市有一百多万人居住。"
+    },
+    {
+      "word": "mind",
+      "meaning": "n. 思想；想法；v. 介意；关心",
+      "sentence": "Do you mind opening the window?",
+      "sentence_translation": "你介意打开窗户吗？"
+    },
+    {
+      "word": "minus",
+      "meaning": "prep.；adj. 负的；减去的",
+      "sentence": "Ten minus three is seven.",
+      "sentence_translation": "十减三等于七。"
+    },
+    {
+      "word": "minute",
+      "meaning": "n. 分钟；一会儿；瞬间；adj. 微小的；详细的",
+      "sentence": "Please wait here for five minutes.",
+      "sentence_translation": "请在这里等五分钟。"
+    },
+    {
+      "word": "mistake",
+      "meaning": "n. 错误；vt. 弄错；误解",
+      "sentence": "Everyone makes a mistake sometimes.",
+      "sentence_translation": "每个人有时都会犯错。"
+    },
+    {
+      "word": "mix",
+      "meaning": "v. 混合；搅拌；n. 混合物",
+      "sentence": "Mix the eggs and milk in a bowl.",
+      "sentence_translation": "在碗里把鸡蛋和牛奶搅拌在一起。"
+    },
+    {
+      "word": "mm (缩写) = millimetre",
+      "meaning": "n. 毫米",
+      "sentence": "The ruler is marked in millimetres.",
+      "sentence_translation": "这把尺子以毫米为单位标刻度。"
+    },
+    {
+      "word": "modern",
+      "meaning": "adj. 现代的；时髦的",
+      "sentence": "Our school has a modern library.",
+      "sentence_translation": "我们学校有一座现代化图书馆。"
+    },
+    {
+      "word": "moment",
+      "meaning": "n. 片刻；瞬间",
+      "sentence": "Please wait a moment.",
+      "sentence_translation": "请稍等片刻。"
+    },
+    {
+      "word": "Monday",
+      "meaning": "n. 星期一",
+      "sentence": "We have an English lesson on Monday.",
+      "sentence_translation": "我们星期一有一节英语课。"
+    },
+    {
+      "word": "monitor",
+      "meaning": "n. 班长；监视器；v. 监视；监测",
+      "sentence": "Our monitor helps the teacher in class.",
+      "sentence_translation": "我们的班长在课堂上帮助老师。"
+    },
+    {
+      "word": "motor",
+      "meaning": "n. 发动机；马达；adj. 肌肉运动的；机动的",
+      "sentence": "The motor makes the machine work.",
+      "sentence_translation": "马达使机器运转。"
+    },
+    {
+      "word": "motto",
+      "meaning": "n. 箴言；格言；座右铭",
+      "sentence": "“Never give up” is our class motto.",
+      "sentence_translation": "“永不放弃”是我们的班级格言。"
+    },
+    {
+      "word": "movement",
+      "meaning": "n. 运动；活动；移动",
+      "sentence": "Regular movement is good for our health.",
+      "sentence_translation": "有规律的运动对我们的健康有好处。"
+    },
+    {
+      "word": "museum",
+      "meaning": "n. 博物馆；博物院",
+      "sentence": "We visited a history museum last week.",
+      "sentence_translation": "上周我们参观了一家历史博物馆。"
+    },
+    {
+      "word": "musician",
+      "meaning": "n. 音乐家；乐师",
+      "sentence": "The musician played a beautiful song.",
+      "sentence_translation": "这位音乐家演奏了一首优美的歌曲。"
+    },
+    {
+      "word": "mutton",
+      "meaning": "n. 羊肉",
+      "sentence": "My grandfather likes mutton soup.",
+      "sentence_translation": "我爷爷喜欢喝羊肉汤。"
+    },
+    {
+      "word": "myself",
+      "meaning": "pron. 我自己",
+      "sentence": "I finished the homework by myself.",
+      "sentence_translation": "我自己完成了作业。"
+    }
+  ],
+  "article": {
+    "title": "A Day at the Modern Museum",
+    "text": "Last Monday, our class visited a modern museum in the middle of the city. Our monitor was the main member of the group. Before the trip, our teacher sent a message to every student and asked us to arrive on time. We went there by bus, which was a quick and easy means of transport. The museum had many interesting things. We saw an old machine, pictures, and materials used by people many years ago. A musician was playing music near the main hall. It seemed almost magic. At lunch time, we had a simple meal. Some students ate meat, while others drank milk and ate vegetables. After lunch, a guide told us the meaning of several signs and mentioned some important moments in history. I made a few notes in my memo book because I wanted to remember what I learned. I made one small mistake when I wrote a date, but my friend helped me correct it. The teacher said that learning is not only about marks. The most important thing is to keep an open mind and learn something new. I enjoyed the trip and hope to visit the museum again.",
+    "translation": "上星期一，我们班参观了市中心的一座现代化博物馆。我们的班长是小组的主要成员。出发前，老师给每位学生发了消息，要求大家准时到达。我们乘公共汽车去那里，这是一种快捷又方便的交通方式。博物馆里有许多有趣的东西。我们看到了旧机器、图片，以及许多年前人们使用的材料。一个音乐家正在大厅附近演奏音乐，听起来几乎像魔法一样。午餐时间，我们吃了一顿简单的饭。一些学生吃肉，另一些学生喝牛奶、吃蔬菜。午饭后，导游讲解了几个标志的含义，并提到了历史上的一些重要时刻。我在备忘本上记了几条笔记，因为我想记住学到的内容。写日期时我犯了一个小错误，但朋友帮我改正了。老师说，学习不仅仅是为了分数，最重要的是保持开放的心态，不断学习新东西。我很喜欢这次旅行，希望能再次参观这座博物馆。"
+  }
+}
